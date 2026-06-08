@@ -1,0 +1,14 @@
+# Local backup of real keys, large word lists, and other non-published data
+backup/
+
+# Generated keypairs — never publish private keys
+output/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local Claude Code / editor config
+.claude/
+.vscode/
+.idea/
